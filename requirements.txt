@@ -1,0 +1,10 @@
+PyQt5>=5.15.0
+pyqtgraph>=0.13.0
+numpy>=1.21.0
+pandas>=1.3.0
+onnxruntime>=1.12.0
+openpyxl>=3.0.0
+scipy>=1.7.0
+
+# 模型训练需要（可选，非必须）
+# torch>=1.12.0

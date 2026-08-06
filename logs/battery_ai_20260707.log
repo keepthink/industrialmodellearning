@@ -1,0 +1,11 @@
+2026-07-07 09:21:46 - battery_ai - INFO - 分容预测报表已导出: samples\capacity_report.xlsx
+2026-07-07 09:21:46 - battery_ai - INFO - HPPC脉冲解析报表已导出: samples\hppc_report.xlsx
+2026-07-07 09:22:39 - battery_ai - INFO - 分容预测报表已导出: samples\capacity_report.xlsx
+2026-07-07 09:22:39 - battery_ai - INFO - HPPC脉冲解析报表已导出: samples\hppc_report.xlsx
+2026-07-07 09:22:39 - battery_ai - INFO - 异常预警报表已导出: samples\anomaly_report.xlsx
+2026-07-07 09:24:42 - battery_ai - WARNING - 通道0数据不足，无法预测
+2026-07-07 09:24:45 - battery_ai - WARNING - 通道0数据不足，无法预测
+2026-07-07 11:45:51 - battery_ai - INFO - 模型 unified_transformer 从 C:/zxq/work/2026/code/personalcode/工业小模型/充放电/ui/models/unified_transformer_capacity.onnx 导入 (ONNX)
+2026-07-07 11:45:55 - battery_ai - WARNING - 通道0数据不足，无法解析HPPC
+2026-07-07 13:49:27 - battery_ai - WARNING - 通道0数据不足，无法预测
+2026-07-07 13:49:31 - battery_ai - WARNING - 通道0数据不足，无法预测

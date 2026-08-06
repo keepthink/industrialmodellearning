@@ -1,0 +1,10 @@
+2026-07-06 19:19:29 - battery_ai - INFO - 模型 capacity_predictor: 加载成功
+2026-07-06 19:19:29 - battery_ai - INFO - 模型 hppc_parser: 加载成功
+2026-07-06 19:19:29 - battery_ai - INFO - 模型 aging_detector: 加载成功
+2026-07-06 19:19:41 - battery_ai - WARNING - 通道0数据不足，无法预测
+2026-07-06 19:19:43 - battery_ai - INFO - 批量预测完成
+2026-07-06 19:19:48 - battery_ai - WARNING - 通道0数据不足，无法解析HPPC
+2026-07-06 19:19:51 - battery_ai - WARNING - 通道0数据不足，无法检测异常
+2026-07-06 19:19:59 - battery_ai - INFO - 模型 capacity_predictor: 加载成功
+2026-07-06 19:19:59 - battery_ai - INFO - 模型 hppc_parser: 加载成功
+2026-07-06 19:19:59 - battery_ai - INFO - 模型 aging_detector: 加载成功
